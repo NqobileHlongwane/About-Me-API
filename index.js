@@ -5,7 +5,7 @@ app.use(express.json());
 
 let profile = {
   summary: "Persistent and practical developer building a strong portfolio. With a strong focus in software development and web technologies.",
-  languages: ["JavaScript", "PHP", "Python", "HTML", "CSS", "SQL", "React"],
+  languages: ["JavaScript", "PHP", "Python", "HTML", "CSS", "SQL"],
   frameworks: ["Express", "Composer", "GitHub", "Node.js"],
   certifications: [
     "Microsoft Azure AI Fundamentals",
